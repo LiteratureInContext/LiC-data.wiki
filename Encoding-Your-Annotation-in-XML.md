@@ -29,30 +29,30 @@ The <note> can appear anywhere in the body of the TEI. It is helpful to put it a
 `</note>`
 
 ## Required markup
-### <note>
-The <note> element opens the encoding for the annotation.
+### `<note>`
+The `<note>` element opens the encoding for the annotation.
 
-### @xml:id
-@xml:id is an attribute of the <note> element, providing the id of the note to come. Notice that this xml:id is the same as the @corresp in the <ref> element, above.
+### `@xml:id`
+`@xml:id` is an attribute of the <note> element, providing the id of the note to come. Notice that this xml:id is the same as the `@corresp` in the `<ref>` element, above.
 
-### @target
+### `@target`
 @target is another attribute of the <note> element, connecting this note back to the <ref>.
 @type is an attribute indicating the @tye of <note>. In this case, the note is an editorial note.
 @resp is another attribute of the <note> element, indicating who is responsible for crafting the annotation. In this case, the @resp points to an XML file called editors.xml, and within that file, a target identified by an xml:id “TH”. Each named author will have a corresponding unique identifier—two or three letters associated with their name—recorded in the editors.xml file.
 
 ### Optional additions
-#### <p>
-<p>The paragraph element opener—everything between this opening <p> element and the closing </p> element is encoded as a paragraph. If you use the <p> element, be sure all the content, including the image if used, is wrapped inside.
-#### <graphic>
-The <graphic> element indicates that an image has been added to the note. The <graphic> element contains a lot of attribute information (url, alt, source, and caption).
+#### `<p>`
+`<p>`The paragraph element opener—everything between this opening `<p>` element and the closing </p> element is encoded as a paragraph. If you use the `<p>` element, be sure all the content, including the image if used, is wrapped inside.
+#### `<graphic>`
+The `<graphic>` element indicates that an image has been added to the note. The `<graphic>` element contains a lot of attribute information (url, alt, source, and caption).
 #### @url
-If you use an image in your annotation, the @url attribute is **required**. The @url attribute is a pointer to the web address where the image is stored. The app fills out the URL with other content, so authors only need to include the sub-folder “notes” with the filename of the saved image “mariner-bay.jpg”.
-#### @alt
-If you use an image in your annotation, the @alt attribute is **required**. The @alt attribute provides the alternative text description of the image, an accessibity requirement.
-#### @source
-If you use an image, the @source attribute is **required** The @source attribute indicates the resolvable web address where the image was originally sourced from. This will become a link from the caption.
-#### @desc
-If you use an image, the @desc attribute is required. The @desc attribute contains the text of the caption for the image, which will be visible to readers. It will also be a clickable link that points to the @source provided.
+If you use an image in your annotation, the `@url` attribute is **required**. The `@url` attribute is a pointer to the web address where the image is stored. The app fills out the URL with other content, so authors only need to include the sub-folder “notes” with the filename of the saved image “mariner-bay.jpg”.
+#### `@alt`
+If you use an image in your annotation, the `@alt` attribute is **required**. The `@alt` attribute provides the alternative text description of the image, an accessibity requirement.
+#### `@source`
+If you use an image, the `@source` attribute is **required** The `@source` attribute indicates the resolvable web address from which the image was originally sourced. This will become a link from the caption.
+#### `@desc`
+If you use an image, the @desc attribute is required. The `@desc` attribute contains the text of the caption for the image, which will be visible to readers. It will also be a clickable link that points to the @source provided.
 
 
 
