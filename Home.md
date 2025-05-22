@@ -1,1 +1,1 @@
-Welcome to the documentation space for Literature in Context.
+User and contributor documentation, including research and writing guides, XML encoding, and basic user information.
